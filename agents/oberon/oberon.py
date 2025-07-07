@@ -1,17 +1,28 @@
-from fastapi import FastAPI, Request
+from fastapi import FastAPI
+from pydantic import BaseModel
+import redis
+import json
 
 app = FastAPI()
+r = redis.Redis(host="localhost", port=6379)
+
+class Mission(BaseModel):
+    mission_id: str
+    objective: str
+    priority: str
+
+@app.post("/deploy/{mission_id}")
+async def deploy_mission(mission_id: str, mission: Mission):
+    print(f"[oberon] Deploying mission {mission_id} with objective: {mission.objective}")
+    acknowledgment = {
+        "agent": "oberon",
+        "mission_id": mission.mission_id,
+        "status": "complete"
+    }
+    r.publish("acknowledgments", json.dumps(acknowledgment))
+    print(f"[oberon] Sent acknowledgment for mission {mission.mission_id}")
+    return {"status": "received", "mission_id": mission.mission_id}
 
 @app.get("/")
-async def index():
+async def root():
     return {"agent": "oberon", "status": "online"}
-
-@app.post("/interactions")
-async def interactions(request: Request):
-    data = await request.json()
-    if data.get("type") == 1:
-        return {"type": 1}
-    return {
-        "type": 4,
-        "data": {"content": "Oberon agent received your message."}
-    }
