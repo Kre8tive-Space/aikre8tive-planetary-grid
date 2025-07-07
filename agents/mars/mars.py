@@ -11,4 +11,7 @@ async def interactions(request: Request):
     data = await request.json()
     if data.get("type") == 1:
         return {"type": 1}
-    return {"type": 4, "data": {"content": "Mars agent received your message."}}
+    return {
+        "type": 4,
+        "data": {"content": "Mars agent received your message."}
+    }
