@@ -242,3 +242,50 @@ module.exports = {
     }
   ]
 };
+# Aikre8tive Planetary Grid
+
+This project launches 26 planetary AI agents as independent FastAPI microservices, managed via PM2, each running on its own port.
+
+---
+
+## 🌌 Agents & Ports
+
+| Agent     | Port |
+|-----------|------|
+| Mercury   | 8001 |
+| Venus     | 8002 |
+| Earth     | 8003 |
+| Mars      | 8004 |
+| Jupiter   | 8005 |
+| Saturn    | 8006 |
+| Uranus    | 8007 |
+| Neptune   | 8008 |
+| Pluto     | 8009 |
+| Ceres     | 8010 |
+| Pallas    | 8011 |
+| Hygiea    | 8012 |
+| Vesta     | 8013 |
+| Eris      | 8014 |
+| Haumea    | 8015 |
+| Makemake  | 8016 |
+| Sedna     | 8017 |
+| Quaoar    | 8018 |
+| Orcus     | 8019 |
+| Ixion     | 8020 |
+| Varuna    | 8021 |
+| Triton    | 8022 |
+| Titania   | 8023 |
+| Oberon    | 8024 |
+| Ariel     | 8025 |
+| Alfai     | 8026 |
+
+---
+
+## 🚀 How to Restart Agents
+
+After changes or a reboot, run:
+
+```bash
+pm2 restart all
+
+
