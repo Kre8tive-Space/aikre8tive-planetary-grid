@@ -88,3 +88,157 @@ For Termux:
 ```bash
 chmod +x scripts/termux-deploy.sh
 ./scripts/termux-deploy.sh
+module.exports = {
+  apps: [
+    {
+      name: "mercury",
+      script: "./agents/mercury/mercury.py",
+      interpreter: "python3",
+      env: { PORT: 8001, TRACK: "General" }
+    },
+    {
+      name: "venus",
+      script: "./agents/venus/venus.py",
+      interpreter: "python3",
+      env: { PORT: 8002, TRACK: "Qualcomm NLP" }
+    },
+    {
+      name: "earth",
+      script: "./agents/earth/earth.py",
+      interpreter: "python3",
+      env: { PORT: 8003, TRACK: "Data" }
+    },
+    {
+      name: "mars",
+      script: "./agents/mars/mars.py",
+      interpreter: "python3",
+      env: { PORT: 8004, TRACK: "Vector" }
+    },
+    {
+      name: "jupiter",
+      script: "./agents/jupiter/jupiter.py",
+      interpreter: "python3",
+      env: { PORT: 8005, TRACK: "Hyperparameter" }
+    },
+    {
+      name: "saturn",
+      script: "./agents/saturn/saturn.py",
+      interpreter: "python3",
+      env: { PORT: 8006, TRACK: "Vector Store" }
+    },
+    {
+      name: "uranus",
+      script: "./agents/uranus/uranus.py",
+      interpreter: "python3",
+      env: { PORT: 8007, TRACK: "Agent Broker" }
+    },
+    {
+      name: "neptune",
+      script: "./agents/neptune/neptune.py",
+      interpreter: "python3",
+      env: { PORT: 8008, TRACK: "Snowflake" }
+    },
+    {
+      name: "pluto",
+      script: "./agents/pluto/pluto.py",
+      interpreter: "python3",
+      env: { PORT: 8009, TRACK: "Retry" }
+    },
+    {
+      name: "ceres",
+      script: "./agents/ceres/ceres.py",
+      interpreter: "python3",
+      env: { PORT: 8010, TRACK: "Performance Metrics" }
+    },
+    {
+      name: "pallas",
+      script: "./agents/pallas/pallas.py",
+      interpreter: "python3",
+      env: { PORT: 8011, TRACK: "Sentiment" }
+    },
+    {
+      name: "hygiea",
+      script: "./agents/hygiea/hygiea.py",
+      interpreter: "python3",
+      env: { PORT: 8012, TRACK: "Bias Audit" }
+    },
+    {
+      name: "vesta",
+      script: "./agents/vesta/vesta.py",
+      interpreter: "python3",
+      env: { PORT: 8013, TRACK: "Token" }
+    },
+    {
+      name: "eris",
+      script: "./agents/eris/eris.py",
+      interpreter: "python3",
+      env: { PORT: 8014, TRACK: "Threat Detection" }
+    },
+    {
+      name: "haumea",
+      script: "./agents/haumea/haumea.py",
+      interpreter: "python3",
+      env: { PORT: 8015, TRACK: "Summarizer" }
+    },
+    {
+      name: "makemake",
+      script: "./agents/makemake/makemake.py",
+      interpreter: "python3",
+      env: { PORT: 8016, TRACK: "Retraining" }
+    },
+    {
+      name: "sedna",
+      script: "./agents/sedna/sedna.py",
+      interpreter: "python3",
+      env: { PORT: 8017, TRACK: "Compliance" }
+    },
+    {
+      name: "quaoar",
+      script: "./agents/quaoar/quaoar.py",
+      interpreter: "python3",
+      env: { PORT: 8018, TRACK: "Scaling" }
+    },
+    {
+      name: "orcus",
+      script: "./agents/orcus/orcus.py",
+      interpreter: "python3",
+      env: { PORT: 8019, TRACK: "QA" }
+    },
+    {
+      name: "ixion",
+      script: "./agents/ixion/ixion.py",
+      interpreter: "python3",
+      env: { PORT: 8020, TRACK: "DevOps Finalizer" }
+    },
+    {
+      name: "varuna",
+      script: "./agents/varuna/varuna.py",
+      interpreter: "python3",
+      env: { PORT: 8021, TRACK: "API Docs" }
+    },
+    {
+      name: "triton",
+      script: "./agents/triton/triton.py",
+      interpreter: "python3",
+      env: { PORT: 8022, TRACK: "Streaming" }
+    },
+    {
+      name: "titania",
+      script: "./agents/titania/titania.py",
+      interpreter: "python3",
+      env: { PORT: 8023, TRACK: "UI Health" }
+    },
+    {
+      name: "oberon",
+      script: "./agents/oberon/oberon.py",
+      interpreter: "python3",
+      env: { PORT: 8024, TRACK: "Audit Recorder" }
+    },
+    {
+      name: "ariel",
+      script: "./agents/ariel/ariel.py",
+      interpreter: "python3",
+      env: { PORT: 8025, TRACK: "Reporting" }
+    }
+  ]
+};
