@@ -1,0 +1,30 @@
+module.exports = {
+  apps: [
+    { name: "mercury", script: "./agents/mercury/mercury.py", interpreter: "python3", env: { PORT: 8001 } },
+    { name: "venus", script: "./agents/venus/venus.py", interpreter: "python3", env: { PORT: 8002 } },
+    { name: "earth", script: "./agents/earth/earth.py", interpreter: "python3", env: { PORT: 8003 } },
+    { name: "mars", script: "./agents/mars/mars.py", interpreter: "python3", env: { PORT: 8004 } },
+    { name: "jupiter", script: "./agents/jupiter/jupiter.py", interpreter: "python3", env: { PORT: 8005 } },
+    { name: "saturn", script: "./agents/saturn/saturn.py", interpreter: "python3", env: { PORT: 8006 } },
+    { name: "uranus", script: "./agents/uranus/uranus.py", interpreter: "python3", env: { PORT: 8007 } },
+    { name: "neptune", script: "./agents/neptune/neptune.py", interpreter: "python3", env: { PORT: 8008 } },
+    { name: "pluto", script: "./agents/pluto/pluto.py", interpreter: "python3", env: { PORT: 8009 } },
+    { name: "ceres", script: "./agents/ceres/ceres.py", interpreter: "python3", env: { PORT: 8010 } },
+    { name: "pallas", script: "./agents/pallas/pallas.py", interpreter: "python3", env: { PORT: 8011 } },
+    { name: "hygiea", script: "./agents/hygiea/hygiea.py", interpreter: "python3", env: { PORT: 8012 } },
+    { name: "vesta", script: "./agents/vesta/vesta.py", interpreter: "python3", env: { PORT: 8013 } },
+    { name: "eris", script: "./agents/eris/eris.py", interpreter: "python3", env: { PORT: 8014 } },
+    { name: "haumea", script: "./agents/haumea/haumea.py", interpreter: "python3", env: { PORT: 8015 } },
+    { name: "makemake", script: "./agents/makemake/makemake.py", interpreter: "python3", env: { PORT: 8016 } },
+    { name: "sedna", script: "./agents/sedna/sedna.py", interpreter: "python3", env: { PORT: 8017 } },
+    { name: "quaoar", script: "./agents/quaoar/quaoar.py", interpreter: "python3", env: { PORT: 8018 } },
+    { name: "orcus", script: "./agents/orcus/orcus.py", interpreter: "python3", env: { PORT: 8019 } },
+    { name: "ixion", script: "./agents/ixion/ixion.py", interpreter: "python3", env: { PORT: 8020 } },
+    { name: "varuna", script: "./agents/varuna/varuna.py", interpreter: "python3", env: { PORT: 8021 } },
+    { name: "triton", script: "./agents/triton/triton.py", interpreter: "python3", env: { PORT: 8022 } },
+    { name: "titania", script: "./agents/titania/titania.py", interpreter: "python3", env: { PORT: 8023 } },
+    { name: "oberon", script: "./agents/oberon/oberon.py", interpreter: "python3", env: { PORT: 8024 } },
+    { name: "ariel", script: "./agents/ariel/ariel.py", interpreter: "python3", env: { PORT: 8025 } },
+    { name: "alfai", script: "./agents/alfai/alfai.py", interpreter: "python3", env: { PORT: 8026 } }
+  ]
+};
